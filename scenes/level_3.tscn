@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://dhrlh58k2ijcx"]
+
+[ext_resource type="Script" uid="uid://dhpbtsiquf1jb" path="res://scripts/level_3.gd" id="1_70nk6"]
+[ext_resource type="Theme" uid="uid://bqgb3f52ifudq" path="res://game_theme.tres" id="1_q2dsb"]
+[ext_resource type="Texture2D" uid="uid://bamnvia5l2p45" path="res://bg_3/Clemensbg_4.png" id="2_ax3dk"]
+[ext_resource type="Texture2D" uid="uid://b3hrxq8ss4pgc" path="res://clemens_pointers/pointer_1/clemens_pointers1.png" id="3_q2dsb"]
+[ext_resource type="Texture2D" uid="uid://cwmcvfcstmbpe" path="res://clemens_pointers/pointer_1/clemens_pointers2.png" id="4_p3r0x"]
+[ext_resource type="Texture2D" uid="uid://chyk31ktey6al" path="res://clemens_pointers/pointer_2/clemens_pointer1.png" id="5_5xqnf"]
+[ext_resource type="Texture2D" uid="uid://c3peye0wbxj7m" path="res://clemens_pointers/pointer_2/clemens_pointer2.png" id="6_una4e"]
+[ext_resource type="Texture2D" uid="uid://cqyep852h8fcc" path="res://clemens_pointers/pointer_3/clemens_pointer1.png" id="7_ema3p"]
+[ext_resource type="Texture2D" uid="uid://ug17pjl6on40" path="res://clemens_pointers/pointer_4/clemens_pointer1.png" id="8_8uepa"]
+[ext_resource type="Texture2D" uid="uid://bbkoox1poy8i0" path="res://sprites_3/Sean/Sean_normal.png" id="9_q7pjq"]
+[ext_resource type="Texture2D" uid="uid://dt3asj6n3uwki" path="res://sprites_3/Sadie2/Sadie2_normal.png" id="10_wa6ex"]
+[ext_resource type="Texture2D" uid="uid://dswpqx3mt8r48" path="res://sprites_3/Tilly/Tilly_normal.png" id="11_sx8yt"]
+[ext_resource type="Texture2D" uid="uid://cc35eflu0wl74" path="res://sprites_3/Dutch2/Dutch2_normal.png" id="12_k5r18"]
+
+[node name="Level3" type="Control" unique_id=490429810]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_q2dsb")
+script = ExtResource("1_70nk6")
+
+[node name="Background" type="TextureRect" parent="." unique_id=328324311]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ax3dk")
+stretch_mode = 6
+
+[node name="Navigation_1" type="Control" parent="Background" unique_id=1204624148]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow1" type="TextureButton" parent="Background/Navigation_1" unique_id=1361750655]
+layout_mode = 0
+offset_left = 789.0
+offset_top = 546.0
+offset_right = 959.0
+offset_bottom = 629.0
+texture_normal = ExtResource("3_q2dsb")
+
+[node name="Arrow2" type="TextureButton" parent="Background/Navigation_1" unique_id=580819049]
+layout_mode = 0
+offset_left = 487.0
+offset_top = 315.0
+offset_right = 575.0
+offset_bottom = 392.0
+texture_normal = ExtResource("4_p3r0x")
+
+[node name="Navigation_2" type="Control" parent="Background" unique_id=1795448500]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow3" type="TextureButton" parent="Background/Navigation_2" unique_id=245812037]
+layout_mode = 0
+offset_left = 625.0
+offset_top = 608.0
+offset_right = 764.0
+offset_bottom = 700.0
+texture_normal = ExtResource("5_5xqnf")
+
+[node name="Arrow4" type="TextureButton" parent="Background/Navigation_2" unique_id=985494253]
+layout_mode = 0
+offset_left = 860.0
+offset_top = 349.0
+offset_right = 947.0
+offset_bottom = 415.0
+texture_normal = ExtResource("6_una4e")
+
+[node name="Navigation_3" type="Control" parent="Background" unique_id=1405167711]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow5" type="TextureButton" parent="Background/Navigation_3" unique_id=315187059]
+layout_mode = 0
+offset_left = 315.0
+offset_top = 606.0
+offset_right = 451.0
+offset_bottom = 689.0
+texture_normal = ExtResource("7_ema3p")
+
+[node name="Navigation_4" type="Control" parent="Background" unique_id=1261141734]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow6" type="TextureButton" parent="Background/Navigation_4" unique_id=84954876]
+layout_mode = 0
+offset_left = 562.0
+offset_top = 614.0
+offset_right = 687.0
+offset_bottom = 707.0
+texture_normal = ExtResource("8_8uepa")
+
+[node name="Characters_1" type="Control" parent="Background" unique_id=1741413782]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Sean" type="Sprite2D" parent="Background/Characters_1" unique_id=960575770]
+visible = false
+position = Vector2(260, 382)
+texture = ExtResource("9_q7pjq")
+
+[node name="Characters_2" type="Control" parent="Background" unique_id=1494758904]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Sadie" type="Sprite2D" parent="Background/Characters_2" unique_id=1588314398]
+visible = false
+position = Vector2(879, 383)
+texture = ExtResource("10_wa6ex")
+
+[node name="Characters_3" type="Control" parent="Background" unique_id=892198387]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Tilly" type="Sprite2D" parent="Background/Characters_3" unique_id=1714210261]
+visible = false
+position = Vector2(785, 363)
+texture = ExtResource("11_sx8yt")
+
+[node name="Characters_4" type="Control" parent="Background" unique_id=1003401950]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Dutch" type="Sprite2D" parent="Background/Characters_4" unique_id=1580249308]
+visible = false
+position = Vector2(785, 363)
+texture = ExtResource("12_k5r18")
+
+[connection signal="button_down" from="Background/Navigation_1/Arrow1" to="." method="_on_arrow_1_button_down"]
+[connection signal="button_down" from="Background/Navigation_1/Arrow2" to="." method="_on_arrow_2_button_down"]
+[connection signal="button_down" from="Background/Navigation_2/Arrow3" to="." method="_on_arrow_3_button_down"]
+[connection signal="button_down" from="Background/Navigation_2/Arrow4" to="." method="_on_arrow_4_button_down"]
+[connection signal="button_down" from="Background/Navigation_3/Arrow5" to="." method="_on_arrow_5_button_down"]
+[connection signal="button_down" from="Background/Navigation_4/Arrow6" to="." method="_on_arrow_6_button_down"]

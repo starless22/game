@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dqdp6uw5de3fr"]
+
+[sub_resource type="GDScript" id="GDScript_17not"]
+script/source = "extends ColorRect
+
+var time_on_screen = 0
+var max_time_on_screen = 0.5
+
+func _process(delta: float) -> void:
+	time_on_screen += delta
+	
+	var coef = time_on_screen/max_time_on_screen
+	if coef>1:
+		coef = 1
+	self.color = Color(1,1,1,1-coef)
+	
+	if time_on_screen>max_time_on_screen:
+		queue_free()
+"
+
+[node name="FadeScreen" type="ColorRect" unique_id=352964108]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2095747, 0.15959492, 0.14883462, 1)
+script = SubResource("GDScript_17not")

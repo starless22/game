@@ -1,0 +1,6 @@
+[gd_resource type="Theme" format=3 uid="uid://dccp8ymd5ip6b"]
+
+[ext_resource type="FontFile" uid="uid://cca1j0mommgqq" path="res://Fonts/SedgwickAve-Regular.ttf" id="1_p0yrp"]
+
+[resource]
+default_font = ExtResource("1_p0yrp")

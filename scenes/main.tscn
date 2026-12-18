@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://cqow47bch5ocs"]
+
+[ext_resource type="Theme" uid="uid://dccp8ymd5ip6b" path="res://game_theme.tres" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://dt2ofan62emnk" path="res://scripts/main.gd" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://c5u1sbpki3p7s" path="res://visual_assets/backgroundim.png" id="3_sugp2"]
+
+[node name="Main" type="Control" unique_id=416402619]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_0wfyh")
+script = ExtResource("1_o5qli")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1696500983]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_sugp2")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1818077473]
+layout_mode = 0
+offset_left = 326.0
+offset_top = 219.0
+offset_right = 762.0
+offset_bottom = 393.0
+color = Color(0, 0, 0, 0.4392157)
+
+[node name="Button" type="Button" parent="." unique_id=1536601761]
+custom_minimum_size = Vector2(240, 55)
+layout_mode = 0
+offset_left = 423.0
+offset_top = 434.0
+offset_right = 664.0
+offset_bottom = 489.0
+theme_override_font_sizes/font_size = 20
+text = "START"
+
+[node name="ExitButton" type="Button" parent="." unique_id=379108407]
+custom_minimum_size = Vector2(240, 55)
+layout_mode = 0
+offset_left = 423.0
+offset_top = 512.0
+offset_right = 664.0
+offset_bottom = 567.0
+theme_override_font_sizes/font_size = 20
+text = "EXIT"
+
+[node name="TitleContent" type="VBoxContainer" parent="." unique_id=1744312494]
+layout_mode = 0
+offset_left = 235.0
+offset_top = 254.0
+offset_right = 855.0
+offset_bottom = 422.0
+
+[node name="GameTitle" type="Label" parent="TitleContent" unique_id=2066119775]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8392157, 0.6666667, 0.3764706, 1)
+theme_override_font_sizes/font_size = 42
+text = "WILD
+THERAPY"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="TitleContent" unique_id=2037321746]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7607843, 0.7176471, 0.64705884, 1)
+text = "UNFORTUNATE WEEKDAYS OF ARTHUR MORGAN"
+horizontal_alignment = 1
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_down" from="ExitButton" to="." method="_on_exit_button_button_down"]

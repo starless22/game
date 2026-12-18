@@ -1,0 +1,584 @@
+[gd_scene format=3 uid="uid://rg6o1y611bkc"]
+
+[ext_resource type="Script" uid="uid://b75ekwyyu0tvh" path="res://scripts/game_screen.gd" id="1_8mhku"]
+[ext_resource type="Theme" uid="uid://bqgb3f52ifudq" path="res://game_theme.tres" id="1_r30kk"]
+[ext_resource type="Texture2D" uid="uid://cmolsbt5oldi" path="res://visual_assets/dialogue_panel.png" id="2_3uriw"]
+[ext_resource type="Texture2D" uid="uid://2nix88h8dpxl" path="res://visual_assets/journal.png" id="2_85ytm"]
+[ext_resource type="Texture2D" uid="uid://cpfuemsl55e6h" path="res://visual_assets/top_panel.png" id="2_dv2sx"]
+[ext_resource type="Texture2D" uid="uid://lcjr4oxn5fjd" path="res://visual_assets/menu_button.png" id="3_rxmqw"]
+[ext_resource type="Texture2D" uid="uid://c27e5yrarmpjq" path="res://gifs/GifClemens/0.jpg" id="6_r30kk"]
+[ext_resource type="Texture2D" uid="uid://c8c2c5dljvx2g" path="res://gifs/GifClemens/1.jpg" id="7_nx57i"]
+[ext_resource type="Texture2D" uid="uid://cu0t7cbv4g4vt" path="res://gifs/GifClemens/2.jpg" id="8_wa2r8"]
+[ext_resource type="Texture2D" uid="uid://dll5sl8dvjlwb" path="res://gifs/GifClemens/3.jpg" id="9_0it0r"]
+[ext_resource type="Texture2D" uid="uid://bp3b76ivsn2d" path="res://gifs/GifClemens/4.jpg" id="10_u3h3h"]
+[ext_resource type="Texture2D" uid="uid://dxqadmgty4oq5" path="res://gifs/GifClemens/5.jpg" id="11_5p7dj"]
+[ext_resource type="Texture2D" uid="uid://du7uafpgi2q4g" path="res://gifs/GifClemens/6.jpg" id="12_y5tay"]
+[ext_resource type="Texture2D" uid="uid://d0g78oqu40o37" path="res://gifs/GifClemens/7.jpg" id="13_o0irn"]
+[ext_resource type="Texture2D" uid="uid://isapkjep0wqh" path="res://gifs/GifClemens/8.jpg" id="14_aaisq"]
+[ext_resource type="Texture2D" uid="uid://dechh2x8hc7qj" path="res://gifs/GifClemens/9.jpg" id="15_xguyf"]
+[ext_resource type="Texture2D" uid="uid://dycpigtulsq8j" path="res://gifs/GifClemens/10.jpg" id="16_ykvi7"]
+[ext_resource type="Texture2D" uid="uid://cka6w5s7u1qcn" path="res://gifs/GifClemens/11.jpg" id="17_dsw66"]
+[ext_resource type="Texture2D" uid="uid://dtk0djchvyn0p" path="res://gifs/GifClemens/12.jpg" id="18_hcld6"]
+[ext_resource type="Texture2D" uid="uid://crhuhyeu3hwu0" path="res://gifs/GifClemens/13.jpg" id="19_xnwy0"]
+[ext_resource type="Texture2D" uid="uid://bx2530gsjibcg" path="res://gifs/GifClemens/14.jpg" id="20_8mrve"]
+[ext_resource type="Texture2D" uid="uid://bol6n4cakdioh" path="res://gifs/GifClemens/15.jpg" id="21_eagoa"]
+[ext_resource type="Texture2D" uid="uid://b48chgl1gpexu" path="res://gifs/GifClemens/16.jpg" id="22_4gaok"]
+[ext_resource type="Texture2D" uid="uid://cu7vr3pcrb6og" path="res://gifs/GifClemens/17.jpg" id="23_4wn6x"]
+[ext_resource type="Texture2D" uid="uid://yjexlf1nv2qi" path="res://gifs/GifClemens/18.jpg" id="24_6ivex"]
+[ext_resource type="Texture2D" uid="uid://h4s1q5mfnufs" path="res://gifs/GifClemens/19.jpg" id="25_1sfgy"]
+[ext_resource type="Texture2D" uid="uid://b2cvcfre7u8ix" path="res://gifs/GifClemens/20.jpg" id="26_yh10i"]
+[ext_resource type="Texture2D" uid="uid://cns6w2ob3rpip" path="res://gifs/GifClemens/21.jpg" id="27_yldto"]
+[ext_resource type="Texture2D" uid="uid://bdado1s1kcoif" path="res://gifs/GifClemens/22.jpg" id="28_un4gk"]
+[ext_resource type="Texture2D" uid="uid://bswj83n0ayt75" path="res://gifs/GifColter/1.jpg" id="29_o76rr"]
+[ext_resource type="Texture2D" uid="uid://deylm3yrbhcte" path="res://gifs/GifColter/2.jpg" id="30_3ktul"]
+[ext_resource type="Texture2D" uid="uid://dxxmaiedg5to7" path="res://gifs/GifColter/3.jpg" id="31_dfsha"]
+[ext_resource type="Texture2D" uid="uid://dwhk7qfwqtydb" path="res://gifs/GifColter/4.jpg" id="32_k3inr"]
+[ext_resource type="Texture2D" uid="uid://d3ju4dcdlyslj" path="res://gifs/GifColter/5.jpg" id="33_i1jjm"]
+[ext_resource type="Texture2D" uid="uid://74w7eqp21nn5" path="res://gifs/GifColter/6.jpg" id="34_punyj"]
+[ext_resource type="Texture2D" uid="uid://dx30arn5hipej" path="res://gifs/GifColter/7.jpg" id="35_xntqw"]
+[ext_resource type="Texture2D" uid="uid://ml1mgup8ua4v" path="res://gifs/GifColter/8.jpg" id="36_lngbj"]
+[ext_resource type="Texture2D" uid="uid://dqmll6rltntwv" path="res://gifs/GifColter/9.jpg" id="37_fm81m"]
+[ext_resource type="Texture2D" uid="uid://d0gijbsb0u436" path="res://gifs/GifColter/10.jpg" id="38_iwch5"]
+[ext_resource type="Texture2D" uid="uid://tja0fqfvodym" path="res://gifs/GifColter/11.jpg" id="39_uf0xy"]
+[ext_resource type="Texture2D" uid="uid://vx5vrw4jh1hx" path="res://gifs/GifColter/12.jpg" id="40_xprmq"]
+[ext_resource type="Texture2D" uid="uid://ds5lakgvg8hen" path="res://gifs/GifColter/13.jpg" id="41_dnhvy"]
+[ext_resource type="Texture2D" uid="uid://d2v6l8ewjusx2" path="res://gifs/GifColter/14.jpg" id="42_5q4qf"]
+[ext_resource type="Texture2D" uid="uid://dv5flyp815i1s" path="res://gifs/GifColter/15.jpg" id="43_22w16"]
+[ext_resource type="Texture2D" uid="uid://b00nitt7bp5wg" path="res://gifs/GifColter/16.jpg" id="44_rclik"]
+[ext_resource type="Texture2D" uid="uid://4whxagcrbep4" path="res://gifs/GifColter/Untitled-4.jpg" id="45_1s260"]
+[ext_resource type="Texture2D" uid="uid://bwnsifgreoc5j" path="res://gifs/GifHorseshoe/1.jpg" id="47_nifbn"]
+[ext_resource type="Texture2D" uid="uid://biv042wjxtwpp" path="res://gifs/GifHorseshoe/2.jpg" id="48_2pdf6"]
+[ext_resource type="Texture2D" uid="uid://ftebvuenubd" path="res://gifs/GifHorseshoe/3.jpg" id="49_keeqt"]
+[ext_resource type="Texture2D" uid="uid://bspniqgjx8yq1" path="res://gifs/GifHorseshoe/4.jpg" id="50_e5kl6"]
+[ext_resource type="Texture2D" uid="uid://d27dpenekxnh5" path="res://gifs/GifHorseshoe/5.jpg" id="51_rfgdv"]
+[ext_resource type="Texture2D" uid="uid://bt4imewjkcy3x" path="res://gifs/GifHorseshoe/6.jpg" id="52_mavn1"]
+[ext_resource type="Texture2D" uid="uid://c8g6uwso4kxsl" path="res://gifs/GifHorseshoe/7.jpg" id="53_fqlrv"]
+[ext_resource type="Texture2D" uid="uid://m2hek4f4bkfo" path="res://gifs/GifHorseshoe/8.jpg" id="54_af2gy"]
+[ext_resource type="Texture2D" uid="uid://bhc6c2vfvkxqu" path="res://gifs/GifHorseshoe/9.jpg" id="55_mcnyh"]
+[ext_resource type="Texture2D" uid="uid://dqei1mcoh2gjw" path="res://gifs/GifHorseshoe/10.jpg" id="56_mmgrw"]
+[ext_resource type="Texture2D" uid="uid://cddn56mtm02ak" path="res://gifs/GifHorseshoe/11.jpg" id="57_32omn"]
+[ext_resource type="Texture2D" uid="uid://ho8tq3kagl1c" path="res://gifs/GifHorseshoe/12.jpg" id="58_ludre"]
+[ext_resource type="Texture2D" uid="uid://1xma4kvng5jt" path="res://gifs/GifHorseshoe/13.jpg" id="59_xqixq"]
+[ext_resource type="Texture2D" uid="uid://v7sakbn0qgky" path="res://gifs/GifHorseshoe/14.jpg" id="60_3uwfr"]
+[ext_resource type="Texture2D" uid="uid://dy3qr2b73hirt" path="res://gifs/GifHorseshoe/15.jpg" id="61_gyx2c"]
+[ext_resource type="Texture2D" uid="uid://b70j7x8igtpht" path="res://gifs/GifHorseshoe/16.jpg" id="62_gnr7k"]
+[ext_resource type="Texture2D" uid="uid://bo7axa3olpsou" path="res://gifs/GifHorseshoe/17.jpg" id="63_4wfwg"]
+[ext_resource type="Texture2D" uid="uid://bbar32my3d0nb" path="res://gifs/GifHorseshoe/18.jpg" id="64_0xfkw"]
+[ext_resource type="Texture2D" uid="uid://c4qef6sm41ncb" path="res://gifs/GifHorseshoe/19.jpg" id="65_yboem"]
+[ext_resource type="Texture2D" uid="uid://bg08e6ydlnaim" path="res://gifs/GifHorseshoe/20.jpg" id="66_qyofn"]
+[ext_resource type="Texture2D" uid="uid://6y1yay5toy31" path="res://gifs/GifHorseshoe/21.jpg" id="67_s811p"]
+[ext_resource type="Texture2D" uid="uid://ds30y6lc0aeki" path="res://gifs/GifHorseshoe/22.jpg" id="68_g6qpn"]
+[ext_resource type="Texture2D" uid="uid://cqrnyvcb5ca7" path="res://gifs/GifHorseshoe/23.jpg" id="69_ejved"]
+[ext_resource type="Texture2D" uid="uid://g8cp8b0jnh1n" path="res://gifs/GifHorseshoe/24.jpg" id="70_qgy65"]
+[ext_resource type="Texture2D" uid="uid://cw7bik87sndqd" path="res://gifs/GifHorseshoe/25.jpg" id="71_x1ew2"]
+[ext_resource type="Texture2D" uid="uid://i0tuukcufyyg" path="res://gifs/GifHorseshoe/26.jpg" id="72_a01kf"]
+[ext_resource type="Texture2D" uid="uid://cug0qy1066lkq" path="res://gifs/GifHorseshoe/27.jpg" id="73_s8mg7"]
+[ext_resource type="Texture2D" uid="uid://drq00mh7lmavr" path="res://visual_assets/journal_button.png" id="74_nx57i"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4kxuq"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4kxuq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_r30kk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_nx57i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_wa2r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_0it0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_u3h3h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_5p7dj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y5tay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_o0irn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_aaisq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_xguyf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ykvi7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_dsw66")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_hcld6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_xnwy0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_8mrve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_eagoa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_4gaok")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_4wn6x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_6ivex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_1sfgy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_yh10i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_yldto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_un4gk")
+}],
+"loop": 0,
+"name": &"Clemens",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_o76rr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_3ktul")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_dfsha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_k3inr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_i1jjm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_punyj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_xntqw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_lngbj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_fm81m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_iwch5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_uf0xy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_xprmq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_dnhvy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_5q4qf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_22w16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_rclik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1s260")
+}],
+"loop": 0,
+"name": &"Colter",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("47_nifbn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_2pdf6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_keeqt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_e5kl6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_rfgdv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_mavn1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_fqlrv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_af2gy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_mcnyh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_mmgrw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_32omn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_ludre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_xqixq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_3uwfr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_gyx2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_gnr7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_4wfwg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_0xfkw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_yboem")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_qyofn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_s811p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_g6qpn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_ejved")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_qgy65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_x1ew2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_a01kf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_s8mg7")
+}],
+"loop": 0,
+"name": &"Horseshoe",
+"speed": 5.0
+}]
+
+[node name="GameScreen" type="Control" unique_id=1385690176]
+z_index = 15
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_r30kk")
+script = ExtResource("1_8mhku")
+
+[node name="TimerLable" type="Label" parent="." unique_id=1415410204]
+visible = false
+z_index = 15
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.056
+anchor_bottom = 0.059000004
+offset_left = 403.0
+offset_top = 329.0
+offset_right = 605.96
+offset_bottom = 454.402
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer" type="Timer" parent="." unique_id=2107676196]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1466604210]
+layout_mode = 0
+offset_right = 1090.0
+offset_bottom = 38.0
+color = Color(0.4117647, 0.3372549, 0.22745098, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ColorRect" unique_id=945831529]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_dv2sx")
+
+[node name="ChapterLabel" type="Label" parent="ColorRect" unique_id=1938959489]
+visible = false
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = -67.0
+offset_top = -11.0
+offset_right = -443.0
+offset_bottom = 43.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 20
+text = "Chapter: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SessionLabel" type="Label" parent="ColorRect" unique_id=1322652350]
+visible = false
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 382.0
+offset_top = -11.0
+offset_right = 9.0
+offset_bottom = 43.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 20
+text = "Session: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PauseButton" type="TextureButton" parent="ColorRect" unique_id=1483427451]
+layout_mode = 0
+offset_left = 998.0
+offset_right = 1154.0
+offset_bottom = 103.0
+texture_normal = ExtResource("3_rxmqw")
+
+[node name="Label" type="Label" parent="ColorRect/PauseButton" unique_id=989054507]
+visible = false
+layout_mode = 0
+offset_left = 35.0
+offset_top = 22.0
+offset_right = 90.0
+offset_bottom = 66.0
+theme_override_font_sizes/font_size = 22
+text = "Menu"
+
+[node name="CharacterSprite" type="TextureRect" parent="." unique_id=1207388054]
+layout_mode = 0
+offset_left = 138.0
+offset_top = 50.0
+offset_right = 178.0
+offset_bottom = 90.0
+
+[node name="DialogueUI" type="Panel" parent="." unique_id=221147222]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = -236.0
+offset_right = -40.0
+offset_bottom = -16.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_4kxuq")
+
+[node name="TextureRect" type="TextureRect" parent="DialogueUI" unique_id=1759077919]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_3uriw")
+
+[node name="CharacterName" type="Label" parent="DialogueUI" unique_id=712903738]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 0
+offset_left = 15.0
+offset_top = 23.0
+offset_right = 995.0
+offset_bottom = 54.0
+theme_override_font_sizes/font_size = 24
+text = "Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DialogueText" type="Label" parent="DialogueUI" unique_id=1951939501]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 59.0
+offset_right = 995.0
+offset_bottom = 85.0
+theme_override_font_sizes/font_size = 18
+text = "Well, I reckon we oughta talk about that..."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ChoicesContainer" type="VBoxContainer" parent="DialogueUI" unique_id=448477981]
+clip_contents = true
+layout_mode = 0
+offset_left = 15.0
+offset_top = 92.0
+offset_right = 995.0
+offset_bottom = 205.0
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="ResultsUI" type="Control" parent="." unique_id=600466078]
+visible = false
+layout_mode = 1
+anchor_left = -0.163
+anchor_top = -0.12900001
+anchor_right = -0.163
+anchor_bottom = -0.12900001
+offset_left = 220.67
+offset_top = 177.138
+offset_right = 1228.67
+offset_bottom = 757.138
+
+[node name="TextureRect" type="TextureRect" parent="ResultsUI" unique_id=613929594]
+layout_mode = 0
+offset_left = 68.0
+offset_right = 936.7375
+offset_bottom = 578.0
+texture = ExtResource("2_85ytm")
+
+[node name="ContinueButton" type="Button" parent="ResultsUI" unique_id=671837041]
+layout_mode = 0
+offset_left = 573.0
+offset_top = 459.0
+offset_right = 862.0
+offset_bottom = 501.0
+text = "Continue"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ResultsUI" unique_id=527415763]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 539.0
+offset_top = 32.000008
+offset_right = -114.0
+offset_bottom = -210.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="ResultsUI/VBoxContainer" unique_id=450526774]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.26136944, 0.23763502, 0.20491654, 1)
+
+[node name="ReflectionsContainer" type="VBoxContainer" parent="ResultsUI/VBoxContainer" unique_id=1881551412]
+layout_mode = 2
+
+[node name="DiaryUI" type="Control" parent="." unique_id=1369997194]
+visible = false
+z_index = 20
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DiaryBackground" type="TextureRect" parent="DiaryUI" unique_id=862513516]
+layout_mode = 1
+offset_left = 174.0
+offset_top = 119.0
+offset_right = 924.0
+offset_bottom = 618.0
+texture = ExtResource("2_85ytm")
+
+[node name="Title" type="Label" parent="DiaryUI/DiaryBackground" unique_id=130882339]
+layout_mode = 0
+offset_left = 510.0
+offset_top = 30.0
+offset_right = 659.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(0.25145063, 0.201458, 0.16245428, 1)
+theme_override_font_sizes/font_size = 25
+text = "Journal"
+
+[node name="PeopleTitle" type="Label" parent="DiaryUI/DiaryBackground" unique_id=501025695]
+layout_mode = 0
+offset_left = 398.0
+offset_top = 80.0
+offset_right = 525.0
+offset_bottom = 103.0
+theme_override_colors/font_color = Color(0.2622707, 0.18670923, 0.13636297, 1)
+text = "People to talk to"
+
+[node name="PeopleList" type="VBoxContainer" parent="DiaryUI/DiaryBackground" unique_id=200683000]
+layout_mode = 0
+offset_left = 407.0
+offset_top = 116.0
+offset_right = 706.0
+offset_bottom = 238.0
+
+[node name="QuestTitle" type="Label" parent="DiaryUI/DiaryBackground" unique_id=2053987316]
+layout_mode = 0
+offset_left = 401.0
+offset_top = 248.0
+offset_right = 500.0
+offset_bottom = 271.0
+theme_override_colors/font_color = Color(0.19724542, 0.15255794, 0.11250242, 1)
+text = "Quests to do"
+
+[node name="QuestsList" type="VBoxContainer" parent="DiaryUI/DiaryBackground" unique_id=1941089221]
+layout_mode = 0
+offset_left = 399.0
+offset_top = 283.0
+offset_right = 720.0
+offset_bottom = 415.0
+
+[node name="IntroLayer" type="CanvasLayer" parent="." unique_id=1752824767]
+visible = false
+
+[node name="IntroBackground" type="ColorRect" parent="IntroLayer" unique_id=1220063191]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="IntroAnimation" type="AnimatedSprite2D" parent="IntroLayer" unique_id=173269631]
+position = Vector2(546, 362)
+sprite_frames = SubResource("SpriteFrames_4kxuq")
+animation = &"Horseshoe"
+
+[node name="JournalButton" type="TextureButton" parent="." unique_id=189875574]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("74_nx57i")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="button_down" from="ColorRect/PauseButton" to="." method="_on_pause_button_button_down"]
+[connection signal="button_down" from="ResultsUI/ContinueButton" to="." method="_on_continue_button_button_down"]
+[connection signal="pressed" from="JournalButton" to="." method="_on_journal_button_pressed"]

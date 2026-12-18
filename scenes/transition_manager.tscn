@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bq3d35ioymgfe"]
+
+[ext_resource type="Script" uid="uid://u5m4f8ua80mr" path="res://scripts/transition_manager.gd" id="1_nk83w"]
+
+[node name="TransitionManager" type="CanvasLayer" unique_id=1611757244]
+process_mode = 3
+script = ExtResource("1_nk83w")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=465724780]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14917585, 0.12473305, 0.10272051, 1)

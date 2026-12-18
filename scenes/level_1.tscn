@@ -1,0 +1,172 @@
+[gd_scene format=3 uid="uid://l1dhtqji1d6x"]
+
+[ext_resource type="Theme" uid="uid://bqgb3f52ifudq" path="res://game_theme.tres" id="1_2aecg"]
+[ext_resource type="Script" uid="uid://urp2vjq7np5s" path="res://scripts/level_1.gd" id="1_014kd"]
+[ext_resource type="Texture2D" uid="uid://melsenhfw7m6" path="res://bg_1/Colterbg_1.png" id="2_5xbjy"]
+[ext_resource type="Texture2D" uid="uid://d078d06iru5rk" path="res://sprites_1/Dutch/Dutch_normal.png" id="2_bswci"]
+[ext_resource type="Texture2D" uid="uid://4fix8ty0jkem" path="res://sprites_1/Charles/Charles_normal.png" id="2_rus8k"]
+[ext_resource type="Texture2D" uid="uid://doq4vmurritj5" path="res://colter_pointers/pointer_1/colter1_pointer2.png" id="3_go7sj"]
+[ext_resource type="Texture2D" uid="uid://whr32mb40wma" path="res://colter_pointers/pointer_1/colter1_pointer1.png" id="4_7gny6"]
+[ext_resource type="Texture2D" uid="uid://d1hy61kr8iawq" path="res://colter_pointers/pointer_1/colter1_pointer3.png" id="5_2aecg"]
+[ext_resource type="Texture2D" uid="uid://ci600dq5c5vx1" path="res://colter_pointers/pointer_2/colter2_pointer2.png" id="6_6dial"]
+[ext_resource type="Texture2D" uid="uid://bxcp3jbhoj8jm" path="res://colter_pointers/pointer_2/colter2_pointer1.png" id="7_7nomh"]
+[ext_resource type="Texture2D" uid="uid://dalgjufeor25p" path="res://colter_pointers/pointer_3/colter3_pointer.png" id="8_1s4pk"]
+[ext_resource type="Texture2D" uid="uid://dmas85rm1c1ui" path="res://colter_pointers/pointer_4/colter4_pointer.png" id="9_x2xxo"]
+[ext_resource type="Texture2D" uid="uid://cfymqta8b2be5" path="res://colter_pointers/pointer_5/colter5_pointer.png" id="10_2cbcq"]
+[ext_resource type="Texture2D" uid="uid://dn2fwolkopqjk" path="res://sprites_1/John/John_normal.png" id="12_7gny6"]
+
+[node name="Level1" type="Control" unique_id=383445428]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_2aecg")
+script = ExtResource("1_014kd")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1314663120]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_5xbjy")
+stretch_mode = 6
+
+[node name="Navigation_1" type="Control" parent="Background" unique_id=1487836797]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow1" type="TextureButton" parent="Background/Navigation_1" unique_id=2084570594]
+layout_mode = 0
+offset_left = 342.0
+offset_top = 624.0
+offset_right = 419.0
+offset_bottom = 701.0
+texture_normal = ExtResource("3_go7sj")
+
+[node name="Arrow3" type="TextureButton" parent="Background/Navigation_1" unique_id=1194190811]
+layout_mode = 0
+offset_left = 156.0
+offset_top = 466.0
+offset_right = 233.0
+offset_bottom = 543.0
+texture_normal = ExtResource("4_7gny6")
+
+[node name="Arrow2" type="TextureButton" parent="Background/Navigation_1" unique_id=1763060422]
+layout_mode = 0
+offset_left = 879.0
+offset_top = 533.0
+offset_right = 978.0
+offset_bottom = 580.0
+texture_normal = ExtResource("5_2aecg")
+
+[node name="Navigation_2" type="Control" parent="Background" unique_id=1551560219]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow4" type="TextureButton" parent="Background/Navigation_2" unique_id=1588496396]
+layout_mode = 0
+offset_left = 568.0
+offset_top = 459.0
+offset_right = 643.0
+offset_bottom = 499.0
+texture_normal = ExtResource("6_6dial")
+
+[node name="Arrow5" type="TextureButton" parent="Background/Navigation_2" unique_id=859237475]
+layout_mode = 0
+offset_left = 701.0
+offset_top = 638.0
+offset_right = 788.0
+offset_bottom = 704.0
+texture_normal = ExtResource("7_7nomh")
+
+[node name="Navigation_3" type="Control" parent="Background" unique_id=1066997564]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow6" type="TextureButton" parent="Background/Navigation_3" unique_id=340764356]
+layout_mode = 0
+offset_left = 536.0
+offset_top = 615.0
+offset_right = 660.0
+offset_bottom = 698.0
+texture_normal = ExtResource("8_1s4pk")
+
+[node name="Navigation_4" type="Control" parent="Background" unique_id=565214393]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow7" type="TextureButton" parent="Background/Navigation_4" unique_id=1872020506]
+layout_mode = 0
+offset_left = 536.0
+offset_top = 615.0
+offset_right = 660.0
+offset_bottom = 698.0
+texture_normal = ExtResource("9_x2xxo")
+
+[node name="Navigation_5" type="Control" parent="Background" unique_id=657023831]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow8" type="TextureButton" parent="Background/Navigation_5" unique_id=928129937]
+layout_mode = 0
+offset_left = 569.0
+offset_top = 619.0
+offset_right = 693.0
+offset_bottom = 702.0
+texture_normal = ExtResource("10_2cbcq")
+
+[node name="Characters_5" type="Control" parent="Background" unique_id=1070211344]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Dutch" type="Sprite2D" parent="Background/Characters_5" unique_id=610870797]
+visible = false
+position = Vector2(260, 382)
+texture = ExtResource("2_bswci")
+
+[node name="Characters_3" type="Control" parent="Background" unique_id=694841414]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="John" type="Sprite2D" parent="Background/Characters_3" unique_id=95936901]
+visible = false
+position = Vector2(879, 383)
+texture = ExtResource("12_7gny6")
+
+[node name="Characters_4" type="Control" parent="Background" unique_id=1923568205]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Charles" type="Sprite2D" parent="Background/Characters_4" unique_id=1062885122]
+visible = false
+position = Vector2(785, 363)
+texture = ExtResource("2_rus8k")
+
+[connection signal="button_down" from="Background/Navigation_1/Arrow1" to="." method="_on_arrow_1_button_down"]
+[connection signal="button_down" from="Background/Navigation_1/Arrow3" to="." method="_on_arrow_3_button_down"]
+[connection signal="button_down" from="Background/Navigation_1/Arrow2" to="." method="_on_arrow_2_button_down"]
+[connection signal="button_down" from="Background/Navigation_2/Arrow4" to="." method="_on_arrow_4_button_down"]
+[connection signal="button_down" from="Background/Navigation_2/Arrow5" to="." method="_on_arrow_5_button_down"]
+[connection signal="button_down" from="Background/Navigation_3/Arrow6" to="." method="_on_arrow_6_button_down"]
+[connection signal="button_down" from="Background/Navigation_4/Arrow7" to="." method="_on_arrow_7_button_down"]
+[connection signal="button_down" from="Background/Navigation_5/Arrow8" to="." method="_on_arrow_8_button_down"]

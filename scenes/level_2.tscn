@@ -1,0 +1,193 @@
+[gd_scene format=3 uid="uid://b16cmc86ys7qa"]
+
+[ext_resource type="Script" uid="uid://tokdl3d35kq3" path="res://scripts/level_2.gd" id="1_3bmlt"]
+[ext_resource type="Theme" uid="uid://bqgb3f52ifudq" path="res://game_theme.tres" id="1_wdtqu"]
+[ext_resource type="Texture2D" uid="uid://0l6xucohogq4" path="res://bg_2/Horseshoebg_3.png" id="2_igmy8"]
+[ext_resource type="Texture2D" uid="uid://bxil7heqye411" path="res://horseshoe_pointers/pointer_1/horseshoe_pointer1.png" id="3_g2hoc"]
+[ext_resource type="Texture2D" uid="uid://drl2tq77wjjvx" path="res://horseshoe_pointers/pointer_1/horseshoe_pointer2.png" id="4_fldb1"]
+[ext_resource type="Texture2D" uid="uid://cvusa8qyuebrj" path="res://horseshoe_pointers/pointer_2/horseshoe_pointer1.png" id="5_guvtl"]
+[ext_resource type="Texture2D" uid="uid://bh47ij6j4x2vm" path="res://horseshoe_pointers/pointer_2/horseshoe_pointer2.png" id="6_igmy8"]
+[ext_resource type="Texture2D" uid="uid://de8ntalgeh0yf" path="res://visual_assets/pen.png" id="7_igmy8"]
+[ext_resource type="Texture2D" uid="uid://d348d7rtpu8hq" path="res://horseshoe_pointers/pointer_3/horseshoe_pointer1.png" id="7_wdtqu"]
+[ext_resource type="Texture2D" uid="uid://bjqhtgiwltr0" path="res://horseshoe_pointers/pointer_4/Horseshoe_pointer4.png" id="8_7qsfm"]
+[ext_resource type="Texture2D" uid="uid://bhkrupdu2qmo4" path="res://visual_assets/lennyletter.png" id="8_wdtqu"]
+[ext_resource type="Texture2D" uid="uid://b4g4wn8t15w27" path="res://sprites_2/John2/John2_normal.png" id="9_bv48q"]
+[ext_resource type="Texture2D" uid="uid://qc1xuervo4w3" path="res://sprites_2/Lenny/Lenny_normal.png" id="10_k22d5"]
+[ext_resource type="Texture2D" uid="uid://b51qj5dpaef45" path="res://visual_assets/fishingpole.png" id="10_wdtqu"]
+[ext_resource type="Texture2D" uid="uid://mv7u2k62kj66" path="res://sprites_2/Sadie/Sadie_normal.png" id="11_k6a82"]
+[ext_resource type="Texture2D" uid="uid://bbxnhodt5rhpm" path="res://sprites_2/MaryBeth/MaryBeth_normal.png" id="12_1sb0y"]
+[ext_resource type="PackedScene" uid="uid://clmupujoba2fn" path="res://scenes/ObjectPopup.tscn" id="13_g2hoc"]
+
+[node name="Level2" type="Control" unique_id=876061208]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_wdtqu")
+script = ExtResource("1_3bmlt")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1526774108]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_igmy8")
+stretch_mode = 6
+
+[node name="Navigation_1" type="Control" parent="Background" unique_id=129012938]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow1" type="TextureButton" parent="Background/Navigation_1" unique_id=762454295]
+layout_mode = 0
+offset_left = 641.0
+offset_top = 420.0
+offset_right = 740.0
+offset_bottom = 467.0
+texture_normal = ExtResource("3_g2hoc")
+
+[node name="Arrow2" type="TextureButton" parent="Background/Navigation_1" unique_id=632143747]
+layout_mode = 0
+offset_left = 641.0
+offset_top = 626.0
+offset_right = 740.0
+offset_bottom = 695.0
+texture_normal = ExtResource("4_fldb1")
+
+[node name="Navigation_2" type="Control" parent="Background" unique_id=1395298046]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow3" type="TextureButton" parent="Background/Navigation_2" unique_id=1747606664]
+layout_mode = 0
+offset_left = 316.0
+offset_top = 595.0
+offset_right = 449.0
+offset_bottom = 693.0
+texture_normal = ExtResource("5_guvtl")
+
+[node name="Arrow4" type="TextureButton" parent="Background/Navigation_2" unique_id=1173094800]
+layout_mode = 0
+offset_left = 782.0
+offset_top = 366.0
+offset_right = 869.0
+offset_bottom = 432.0
+texture_normal = ExtResource("6_igmy8")
+
+[node name="PenButton" type="TextureButton" parent="Background/Navigation_2" unique_id=1600518185]
+layout_mode = 0
+offset_left = 759.0
+offset_top = 626.0
+offset_right = 816.0
+offset_bottom = 666.0
+texture_normal = ExtResource("7_igmy8")
+
+[node name="LetterButton" type="TextureButton" parent="Background/Navigation_2" unique_id=2047673535]
+layout_mode = 0
+offset_left = 666.0
+offset_top = 377.0
+offset_right = 725.0
+offset_bottom = 417.0
+texture_normal = ExtResource("8_wdtqu")
+
+[node name="Navigation_3" type="Control" parent="Background" unique_id=948254259]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow5" type="TextureButton" parent="Background/Navigation_3" unique_id=1043801491]
+layout_mode = 0
+offset_left = 327.0
+offset_top = 611.0
+offset_right = 451.0
+offset_bottom = 699.0
+texture_normal = ExtResource("7_wdtqu")
+
+[node name="FishingPoleButton" type="TextureButton" parent="Background/Navigation_3" unique_id=1930154557]
+layout_mode = 0
+offset_left = 846.0
+offset_top = 559.0
+offset_right = 1060.0
+offset_bottom = 612.0
+texture_normal = ExtResource("10_wdtqu")
+
+[node name="Navigation_4" type="Control" parent="Background" unique_id=1620488084]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Arrow6" type="TextureButton" parent="Background/Navigation_4" unique_id=1776393569]
+layout_mode = 0
+offset_left = 513.0
+offset_top = 616.0
+offset_right = 637.0
+offset_bottom = 699.0
+texture_normal = ExtResource("8_7qsfm")
+
+[node name="Characters_1" type="Control" parent="Background" unique_id=843706820]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="John2" type="Sprite2D" parent="Background/Characters_1" unique_id=472782082]
+visible = false
+position = Vector2(717, 389)
+texture = ExtResource("9_bv48q")
+
+[node name="Characters_2" type="Control" parent="Background" unique_id=10106321]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Lenny" type="Sprite2D" parent="Background/Characters_2" unique_id=1322056336]
+visible = false
+position = Vector2(272, 401)
+texture = ExtResource("10_k22d5")
+
+[node name="Characters_3" type="Control" parent="Background" unique_id=1387019149]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Sadie" type="Sprite2D" parent="Background/Characters_3" unique_id=1373112280]
+visible = false
+position = Vector2(261, 394)
+texture = ExtResource("11_k6a82")
+
+[node name="Characters_4" type="Control" parent="Background" unique_id=391896324]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MaryBeth" type="Sprite2D" parent="Background/Characters_4" unique_id=171855110]
+visible = false
+position = Vector2(268, 400)
+texture = ExtResource("12_1sb0y")
+
+[node name="ObjectPopup" parent="." unique_id=925522467 instance=ExtResource("13_g2hoc")]
+visible = false
+layout_mode = 0
+
+[connection signal="button_down" from="Background/Navigation_1/Arrow1" to="." method="_on_arrow_1_button_down"]
+[connection signal="button_down" from="Background/Navigation_1/Arrow2" to="." method="_on_arrow_2_button_down"]
+[connection signal="button_down" from="Background/Navigation_2/Arrow3" to="." method="_on_arrow_3_button_down"]
+[connection signal="button_down" from="Background/Navigation_2/Arrow4" to="." method="_on_arrow_4_button_down"]
+[connection signal="pressed" from="Background/Navigation_2/PenButton" to="." method="_on_pen_button_pressed"]
+[connection signal="pressed" from="Background/Navigation_2/LetterButton" to="." method="_on_letter_button_pressed"]
+[connection signal="button_down" from="Background/Navigation_3/Arrow5" to="." method="_on_arrow_5_button_down"]
+[connection signal="pressed" from="Background/Navigation_3/FishingPoleButton" to="." method="_on_fishing_pole_button_pressed"]
+[connection signal="button_down" from="Background/Navigation_4/Arrow6" to="." method="_on_arrow_6_button_down"]

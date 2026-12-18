@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://d1qxgf2dftma7"]
+
+[ext_resource type="Script" uid="uid://b78anrn0dc6yl" path="res://scripts/level_select_button.gd" id="1_5au5s"]
+[ext_resource type="Theme" uid="uid://bqgb3f52ifudq" path="res://game_theme.tres" id="1_qa675"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5au5s"]
+bg_color = Color(0.45490196, 0.23529412, 0.14509805, 0.22352941)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qa675"]
+bg_color = Color(0.3332766, 0.19137985, 0.0687446, 0.48235294)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s1cbd"]
+bg_color = Color(0.2901961, 0.18039216, 0.07450981, 0.2901961)
+
+[node name="LevelSelectButton" type="Button" unique_id=623783123]
+offset_top = 27.0
+offset_right = 247.0
+offset_bottom = 374.0
+theme = ExtResource("1_qa675")
+theme_override_styles/normal = SubResource("StyleBoxFlat_5au5s")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qa675")
+theme_override_styles/hover = SubResource("StyleBoxFlat_s1cbd")
+script = ExtResource("1_5au5s")
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1753497152]
+layout_mode = 0
+offset_top = 347.0
+offset_right = 247.0
+offset_bottom = 418.0
+color = Color(0.13725491, 0.105882354, 0.0627451, 0.48235294)
+
+[node name="CampImage" type="TextureRect" parent="." unique_id=1945235369]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -0.35849
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="percent" type="Label" parent="." unique_id=50672828]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 352.0
+offset_right = 152.0
+offset_bottom = 380.0
+theme_override_font_sizes/font_size = 16
+text = "% done"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=676583225]
+layout_mode = 0
+offset_top = 291.0
+offset_right = 247.0
+offset_bottom = 347.0
+color = Color(1, 1, 1, 0.23921569)
+
+[node name="NameLabel" type="Label" parent="." unique_id=274630367]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -56.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 14
+text = "name"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ChapterLabel" type="Label" parent="." unique_id=1422742305]
+layout_mode = 0
+offset_top = -26.0
+offset_right = 247.0
+text = "Chapter: "
+horizontal_alignment = 1
+
+[node name="ReplayButton" type="Button" parent="." unique_id=1459327827]
+layout_mode = 0
+offset_left = 52.0
+offset_top = 375.0
+offset_right = 195.0
+offset_bottom = 406.0
+theme_override_font_sizes/font_size = 20
+text = "Replay"
+
+[connection signal="button_down" from="." to="." method="_on_button_down"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="button_down" from="ReplayButton" to="." method="_on_button_button_down"]

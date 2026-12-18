@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://clmupujoba2fn"]
+
+[ext_resource type="Theme" uid="uid://bqgb3f52ifudq" path="res://game_theme.tres" id="1_08y28"]
+[ext_resource type="Script" uid="uid://sfrx8d5srk1y" path="res://scripts/object_popup.gd" id="1_lowxb"]
+
+[node name="ObjectPopup" type="Panel" unique_id=925522467]
+theme = ExtResource("1_08y28")
+script = ExtResource("1_lowxb")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1020252363]
+layout_mode = 0
+offset_left = 312.0
+offset_top = 97.0
+offset_right = 785.0
+offset_bottom = 666.0
+
+[node name="Contents" type="Label" parent="." unique_id=846963129]
+layout_mode = 0
+offset_left = 383.0
+offset_top = 208.0
+offset_right = 729.0
+offset_bottom = 469.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Dear Leonard,
+
+I know it is been hard on you, it is been hard 
+on all of us. But we should stay strong and
+not chase the trollys going to Tahiti.
+As there are no trollys going to Tahiti in the
+United States of America.
+
+Your loving father."
+
+[node name="TakeButton" type="Button" parent="." unique_id=181766924]
+layout_mode = 0
+offset_left = 362.0
+offset_top = 594.0
+offset_right = 449.0
+offset_bottom = 639.0
+text = "take"
+
+[node name="LeaveButton" type="Button" parent="." unique_id=1922367949]
+layout_mode = 0
+offset_left = 639.0
+offset_top = 597.0
+offset_right = 729.0
+offset_bottom = 639.0
+text = "Leave"
+
+[connection signal="pressed" from="TakeButton" to="." method="_on_take_button_pressed"]
+[connection signal="pressed" from="LeaveButton" to="." method="_on_leave_button_pressed"]
